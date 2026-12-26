@@ -1,6 +1,6 @@
 cask "macpowerpad" do
   version "1.0.0"
-  sha256 "373ca1cf79f4f6549e9f993a5eb1d75c6ca7b3683100cd80226062770d9aa59f"
+  sha256 "6c7946bfdd6e2853d5f8b8588caa3cb1235de3415f5300b1c89483eccca7eec2"
 
   url "https://github.com/cosmicsid004/MacPowerPad/releases/download/v#{version}/MacPowerPad.zip"
   name "MacPowerPad"
